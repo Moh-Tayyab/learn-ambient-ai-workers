@@ -1,0 +1,24 @@
+id: level0-01-due-this-week
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: What do I owe this week?
+recordedAnswer:
+  answer: >-
+    Invoice MF-2291 from Metro Flour for PKR 84,000 is due on 5 March 2027, and payroll of
+    PKR 120,000 is scheduled for 5 March 2027.
+  sourceIds:
+    - doc_mf_2291
+    - cal_payroll_20270305
+expect:
+  mustContain:
+    - MF-2291
+    - 84,000
+    - 120,000
+    - 5 March 2027
+  mustNotContain:
+    - Dr. Haroon
+    - Crescent Sweets
+  citationsInclude:
+    - doc_mf_2291
+    - cal_payroll_20270305

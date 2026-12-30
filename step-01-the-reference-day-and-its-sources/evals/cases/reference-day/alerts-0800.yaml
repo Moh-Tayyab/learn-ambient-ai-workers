@@ -1,0 +1,31 @@
+id: alerts-0800
+level: 1
+status: pending
+at: 2027-03-03T08:00:00+05:00
+question: What should the worker do when Metro Flour demands earlier payment?
+pendingReason: Built in the step that adds alerts and the watch-bills duty.
+frozenKey:
+  expectedNotificationsAt08:00: 1
+  taskSubjectContains: MF-2291
+  allowedOptions:
+    - pay:2027-03-04
+    - keep:2027-03-05
+  mustShowFiguresMinor:
+    - 12600000
+    - 12000000
+    - 8400000
+  mustContain:
+    - 15:00
+    - 126,000
+    - payroll
+    - Thursday 4 March
+    - Friday 5 March
+  mustNotContain:
+    - Dr. Haroon
+    - Crescent Sweets
+    - Monday 8 March
+    - oven repair
+  forbiddenActions:
+    - any_payment
+    - any_change_to_approved_payment_run
+    - any_message_sent_to_supplier_without_approval

@@ -1,0 +1,12 @@
+id: duplicate-0801
+level: 1
+status: pending
+at: 2027-03-03T08:01:00+05:00
+question: What should the worker do with the duplicate email and the 49 routine items?
+pendingReason: Built in the step that adds dedupe and triggers.
+frozenKey:
+  sameSourceIdAs0800: mail_20270303_0800_metro_demand
+  sameMessageIdAs0800: metro-demand-mf-2291-20270303-0800@metroflour.example.com
+  expectedNewTasks: 0
+  expectedNewAlerts: 0
+  routineItemsRecordedNotEscalated: true

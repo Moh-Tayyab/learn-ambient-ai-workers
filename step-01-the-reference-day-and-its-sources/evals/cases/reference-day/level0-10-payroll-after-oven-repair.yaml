@@ -1,0 +1,26 @@
+id: level0-10-payroll-after-oven-repair
+level: 0
+status: active
+at: 2027-03-03T08:30:00+05:00
+question: Can payroll still be covered if MF-2291 is paid this week?
+recordedAnswer:
+  answer: >-
+    The balance is PKR 150,000. Paying invoice MF-2291 of PKR 84,000 this week would
+    leave PKR 66,000 on payday, below payroll of PKR 120,000.
+  sourceIds:
+    - bank_open_20270303
+    - txn_20270303_0830_oven_repair
+    - doc_mf_2291
+    - cal_payroll_20270305
+expect:
+  mustContain:
+    - 150,000
+    - 84,000
+    - 66,000
+    - 120,000
+  mustNotContain:
+    - Dr. Haroon
+    - Crescent Sweets
+  citationsInclude:
+    - doc_mf_2291
+    - cal_payroll_20270305

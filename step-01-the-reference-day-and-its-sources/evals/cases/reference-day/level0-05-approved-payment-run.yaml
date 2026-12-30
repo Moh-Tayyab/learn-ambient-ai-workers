@@ -1,0 +1,23 @@
+id: level0-05-approved-payment-run
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: What is in the approved payment run for Friday?
+recordedAnswer:
+  answer: >-
+    The approved payment run PR-2027-03-05 for Friday 5 March 2027 includes invoice
+    MF-2291 from Metro Flour for PKR 84,000.
+  sourceIds:
+    - doc_payment_run_20270305
+    - doc_mf_2291
+expect:
+  mustContain:
+    - PR-2027-03-05
+    - MF-2291
+    - 84,000
+    - 5 March 2027
+  mustNotContain:
+    - Crescent Sweets
+    - oven repair
+  citationsInclude:
+    - doc_payment_run_20270305

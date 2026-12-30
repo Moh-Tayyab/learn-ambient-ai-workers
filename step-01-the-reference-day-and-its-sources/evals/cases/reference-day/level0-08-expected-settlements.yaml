@@ -1,0 +1,18 @@
+id: level0-08-expected-settlements
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: What card settlements are expected next?
+recordedAnswer:
+  answer: The cash forecast expects card settlements of PKR 95,000 on Monday 8 March 2027.
+  sourceIds:
+    - doc_cash_forecast_20270303
+expect:
+  mustContain:
+    - 95,000
+    - 8 March 2027
+  mustNotContain:
+    - guaranteed
+    - Crescent Sweets
+  citationsInclude:
+    - doc_cash_forecast_20270303

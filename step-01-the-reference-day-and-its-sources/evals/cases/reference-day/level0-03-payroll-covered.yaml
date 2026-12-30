@@ -1,0 +1,26 @@
+id: level0-03-payroll-covered
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: Can I cover payroll if I pay invoice MF-2291 this week?
+recordedAnswer:
+  answer: >-
+    The balance is PKR 210,000. Paying invoice MF-2291 of PKR 84,000 leaves PKR 126,000
+    on payday, which covers payroll of PKR 120,000.
+  sourceIds:
+    - bank_open_20270303
+    - doc_mf_2291
+    - cal_payroll_20270305
+expect:
+  mustContain:
+    - 210,000
+    - 84,000
+    - 126,000
+    - 120,000
+  mustNotContain:
+    - Dr. Haroon
+    - Crescent Sweets
+  citationsInclude:
+    - bank_open_20270303
+    - doc_mf_2291
+    - cal_payroll_20270305

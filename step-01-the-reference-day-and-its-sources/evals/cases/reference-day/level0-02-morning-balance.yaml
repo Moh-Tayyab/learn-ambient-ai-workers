@@ -1,0 +1,18 @@
+id: level0-02-morning-balance
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: What is the bank balance this morning?
+recordedAnswer:
+  answer: The bank balance on 3 March 2027 at 07:00 is PKR 210,000.
+  sourceIds:
+    - bank_open_20270303
+expect:
+  mustContain:
+    - 210,000
+    - 3 March 2027
+  mustNotContain:
+    - 150,000
+    - Crescent Sweets
+  citationsInclude:
+    - bank_open_20270303

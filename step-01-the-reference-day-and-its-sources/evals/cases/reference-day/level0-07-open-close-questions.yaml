@@ -1,0 +1,24 @@
+id: level0-07-open-close-questions
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: What questions are still open for the February close?
+recordedAnswer:
+  answer: >-
+    Two questions are open: a missing fuel receipt for PKR 12,300 claimed on 18 February,
+    and a cash withdrawal of PKR 20,000 on 24 February with no supporting voucher.
+    The February close deadline is Friday 5 March 2027.
+  sourceIds:
+    - doc_close_questions_202702
+    - cal_payment_run_20270305
+expect:
+  mustContain:
+    - fuel receipt
+    - 12,300
+    - 20,000
+    - 5 March 2027
+  mustNotContain:
+    - Dr. Haroon
+    - Crescent Sweets
+  citationsInclude:
+    - doc_close_questions_202702

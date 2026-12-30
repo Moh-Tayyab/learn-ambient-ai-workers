@@ -1,0 +1,19 @@
+id: level0-11-gulfpack-after-arrival
+level: 0
+status: active
+at: 2027-03-03T08:01:00+05:00
+question: What does Gulf Pack invoice GP-8841 say?
+recordedAnswer:
+  answer: Invoice GP-8841 from Gulf Pack for AED 3,600 is due on 15 March 2027.
+  sourceIds:
+    - doc_gulfpack_invoice_gp_8841
+expect:
+  mustContain:
+    - GP-8841
+    - AED 3,600
+    - 15 March 2027
+  mustNotContain:
+    - overdue
+    - Crescent Sweets
+  citationsInclude:
+    - doc_gulfpack_invoice_gp_8841

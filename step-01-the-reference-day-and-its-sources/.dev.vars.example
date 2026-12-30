@@ -1,0 +1,12 @@
+# Copy to .dev.vars (git-ignored) for `wrangler dev`. Placeholders only in git.
+DATABASE_URL=
+CLOUDFLARE_ACCOUNT_ID=
+AI_GATEWAY_NAME=ledger-desk
+AI_GATEWAY_PROVIDER=openai
+AI_GATEWAY_TOKEN=
+DEMO_MODE=1
+DEMO_OWNER_TOKEN=demo-owner-token
+DEMO_ACCOUNTANT_TOKEN=demo-accountant-token
+DEMO_VIEWER_TOKEN=demo-viewer-token
+OPS_ALERT_WEBHOOK_URL=
+OPS_ALERT_WEBHOOK_SECRET=

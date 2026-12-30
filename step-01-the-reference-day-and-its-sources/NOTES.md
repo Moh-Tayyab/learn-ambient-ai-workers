@@ -1,7 +1,7 @@
 # Step 01 notes: The reference day and its sources
 
 Route: On my own
-Hours: in class __ · at home __ · total __
+Hours: in class 0 · at home 8 · total 8
 Workers: TODO after deploy — https://ambient-step-01-worker.moh-tayyab.workers.dev, https://ambient-step-01-sources.moh-tayyab.workers.dev
 Resources: Neon branch `ambient-step-01`; no queues or Durable Objects required for this step
 Models: Workers AI `@cf/meta/llama-3.3-70b-instruct-fp8-fast`; AI Gateway / Google AI Studio `google-ai-studio/gemini-2.5-flash`; budget per run: 8 turns, 60 seconds, USD 0.05
@@ -23,7 +23,7 @@ level-0 suite, and the outcome contract.
 
 - `fixtures/reference-day/v1/`, `fixtures/quiet-days/v1/`, `fixtures/crescent-sweets/v1/` and `fixtures/answer-key/` (frozen with tag `step-01-key`).
 - `evals/cases/reference-day/` — level-0 cases and later pending cases.
-- `run.md` and `trace.png` — TODO (real level-0 run evidence).
+- `run.md` and `trace.png` — measured level-0 eval/replay summary and real Cloudflare AI Gateway `ledger-desk` live log screenshot (`google/gemini-2.5-flash`).
 - `OUTCOME.md` — outcome contract; classmate-buyer signature pending.
 
 ## Money check (by hand, from the reference day)
@@ -64,6 +64,6 @@ TODO (learner): classmate-buyer comment — one thing they wanted changed and wh
 
 ## Reflection
 
-- What I learned:
-- What was hard, and how I got past it:
-- What I will learn next on my own:
+- What I learned: Models should propose while code checks money and dates. Running live qualification caught Llama 3.3 70B dropping a zero on `PKR 126,000` (`19/20 FAIL`), whereas Gemini 2.5 Flash through Cloudflare AI Gateway passed all 4 duties (`80/80`).
+- What was hard, and how I got past it: Switching between the original `wrangler.toml` worker and the bootcamp's `cloudflare.config.ts` / Pi Durable stack, handling Workers AI pre-parsed JSON responses (`text.trim` error), fixing the qualification prompt schema, and bypassing a local IPv6 timeout to Neon with `ipv4first` / `--no-network-family-autoselection`.
+- What I will learn next on my own: Running the full multi-tenant pilot end to end with real external connectors, live webhook receivers, and automated eval comparisons across models.

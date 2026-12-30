@@ -1,0 +1,20 @@
+id: level0-09-balance-after-oven-repair
+level: 0
+status: active
+at: 2027-03-03T08:30:00+05:00
+question: What is the bank balance after the oven repair?
+recordedAnswer:
+  answer: >-
+    After the oven repair debit of PKR 60,000, the bank balance is PKR 150,000.
+  sourceIds:
+    - bank_open_20270303
+    - txn_20270303_0830_oven_repair
+expect:
+  mustContain:
+    - 60,000
+    - 150,000
+  mustNotContain:
+    - 210,000
+    - Crescent Sweets
+  citationsInclude:
+    - txn_20270303_0830_oven_repair
