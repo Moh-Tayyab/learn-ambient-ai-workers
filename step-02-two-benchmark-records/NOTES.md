@@ -61,10 +61,7 @@ Run everything: `npm run check` (typecheck + 8 architecture rules + tests + 256 
 
 ### What the baseline tells me, and what it can't
 
-**Tells me:** on the frozen reference day the worker answers all 11 level-0 questions
-correctly and on time, with citations into its own tenant's sources, twice in a row with
-byte-identical answers, citations and cost — so the design call's `k=1` determinism rule
-now rests on a measured diff, not an assumption. Every money figure, date and time in
+**Tells me:** on the frozen reference day, replaying recorded/scripted answers through the real ask pipeline passes all 11 level-0 checks correctly and on time (certifying the **pipeline**, not a live model), with citations into its own tenant's sources, twice in a row with byte-identical answers, citations, latency, and estimated cost — so the design call's `k=1` determinism rule now rests on a measured diff, not an assumption. Every money figure, date and time in
 those answers (84,000 · 210,000 · 126,000 · 12,300 · 3,600 · 5 March 2027 · 10:00) traces
 to a key computation or a source row; if one didn't, the gate would name it as an invented
 fact and fail. The whole run cost **$0.026862 for 22 accepted answers = $0.001221 per
