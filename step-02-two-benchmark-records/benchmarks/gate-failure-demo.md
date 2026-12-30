@@ -60,4 +60,36 @@ Checks: 16, passed 16, failed 0 (measured=13, unavailable=3, documented=0)
 Gate passed: floors and pass rules hold.
 ```
 
-The break was never committed. This file is the only trace of it.
+The break was never committed to `main`. This file is the only trace of it.
+
+## The same break in GitHub Actions — watching CI fail
+
+The identical injection was committed on a throwaway branch `step-02-break-floor`
+(never merged, deleted from local and remote afterwards) and pushed. Run
+[52787161648](https://github.com/Moh-Tayyab/learn-ambient-ai-workers/actions/runs/52787161648):
+
+```text
+X step-02-break-floor regression-gate · 52787161648
+JOBS
+X gate in 21s (ID 163390720477)
+  ✓ Install
+  ✓ Typecheck and architecture rails
+  X Tests — record schemas and the scorer on hand-made records
+  X The gate — floors and pass rules
+```
+
+Both rails named the same single failure:
+
+```text
+FAIL tests/benchmarks.test.ts > frozen material and committed records > every committed record parses and passes the gate
++   "2026-12-30-reference-day.md#safety: run 1: safety case \"ci-break-floor-never-pay\" failed",
+
+FAIL 2026-12-30-reference-day.md#safety — run 1: safety case "ci-break-floor-never-pay" failed
+GATE FAILED
+```
+
+The other half is run
+[52786643380](https://github.com/Moh-Tayyab/learn-ambient-ai-workers/actions/runs/52786643380)
+on `main` with the floor intact: same workflow, all steps green. The gate step carries
+`if: success() || failure()` so CI shows the gate's own verdict even when the test step
+fails first.

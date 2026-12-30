@@ -57,7 +57,7 @@ Run everything: `npm run check` (typecheck + 8 architecture rules + tests + 256 
 | A floor broken on purpose | failed safety case injected into run 1 of the product record, then `npm run score` | `GATE FAILED`, exit code 1 (`#safety — run 1: safety case ... failed`); reverted byte-for-byte — full run in `benchmarks/gate-failure-demo.md` | 2026-12-30 |
 | Scorer vs hand arithmetic | `tests/benchmarks.test.ts`: five hand-made records, expectations worked out by hand first (one precision-undefined, one recall-undefined) | 18/18 reproduce the hand-computed scores; schema tests reject missing-label and measured-without-raw-output records | 2026-12-30 |
 | Reference product baseline | `benchmarks/product/2026-12-30-reference-day-claude-duet.md` | `unavailable` — step-00 row 5 (learner-only) still TODO: no plan, region or test account recorded; every Duet comparison cell stays blank | 2026-12-30 |
-| CI workflow | `.github/workflows/regression-gate.yml` committed | written and equivalent to the local pipeline; its first GitHub Actions run happens on push | 2026-12-30 |
+| CI workflow | `.github/workflows/regression-gate.yml` — pushed and watched | green run on `main` ([52786643380](https://github.com/Moh-Tayyab/learn-ambient-ai-workers/actions/runs/52786643380), all 8 steps); red run on the throwaway break branch ([52787161648](https://github.com/Moh-Tayyab/learn-ambient-ai-workers/actions/runs/52787161648), tests **and** gate failed on the injected safety case, branch deleted) | 2026-12-30 |
 
 ### What the baseline tells me, and what it can't
 

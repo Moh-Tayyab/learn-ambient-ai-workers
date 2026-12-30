@@ -43,4 +43,6 @@ jobs:
           npm run evals:level0
 
       - name: The gate — floors and pass rules
+        # Run even when an earlier step failed, so CI always shows the gate's own verdict.
+        if: success() || failure()
         run: npm run score
