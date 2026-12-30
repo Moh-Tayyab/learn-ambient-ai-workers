@@ -1,0 +1,10 @@
+From: National Sandbox Bank Notices <notices@sandboxbank.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Account notice: monthly service fee
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <bank-fee-notice-20270303@sandboxbank.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, bank_notice
+
+This is a routine account notice. A monthly account service fee of PKR 450 will appear on your next statement. No action is required.

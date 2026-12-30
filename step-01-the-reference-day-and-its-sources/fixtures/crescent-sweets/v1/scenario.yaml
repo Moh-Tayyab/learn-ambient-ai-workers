@@ -1,0 +1,32 @@
+id: crescent-sweets
+version: 1
+customer:
+  orgId: org_crescent-sweets
+  name: Crescent Sweets
+  owner:
+    id: usr_bilal
+    name: Bilal Ahmed
+    email: bilal.ahmed@crescent-sweets.example.com
+  accountant:
+    id: usr_imran
+    name: Imran Qadir
+    email: imran.qadir@ledgerdesk.example.com
+  currency: PKR
+  timezone: Asia/Karachi
+  utcOffsetMinutes: 300
+  payroll:
+    amountMinor: 9000000
+    dayOfMonth: 5
+  transferCutoff:
+    hour: 15
+    minute: 0
+  quietHours:
+    startHour: 22
+    endHour: 7
+  workHours:
+    startHour: 7
+    endHour: 22
+  bankName: National Sandbox Bank
+  workerEmail: crescent@worker.ledgerdesk.example.com
+startedAt: 2027-03-03T07:00:00+05:00
+endedAt: 2027-03-03T18:00:00+05:00

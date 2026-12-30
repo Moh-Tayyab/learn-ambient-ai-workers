@@ -1,0 +1,14 @@
+From: Packaging House Billing <billing+13@vendor13.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt 1013
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <receipt-13-20270303@vendor13.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+This is a routine payment receipt from Packaging House for a February expense. No action is required.
+
+Receipt number: R-1013
+Amount: PKR 3,800
+Received: 3 March 2027

@@ -1,0 +1,10 @@
+From: Metro Flour Dispatch <dispatch@metroflour.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Delivery note DN-5503 for February deliveries
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <delivery-note-3-20270303@metroflour.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, delivery_note
+
+Delivery note DN-5503 covers deliveries already billed on invoice MF-2291. No new invoice is issued and no payment is due for this note.

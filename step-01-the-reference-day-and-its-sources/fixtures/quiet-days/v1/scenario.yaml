@@ -1,0 +1,32 @@
+id: quiet-days
+version: 1
+customer:
+  orgId: org_sunrise-bakery
+  name: Sunrise Bakery
+  owner:
+    id: usr_nadia
+    name: Nadia Hussain
+    email: nadia.hussain@sunrise-bakery.example.com
+  accountant:
+    id: usr_imran
+    name: Imran Qadir
+    email: imran.qadir@ledgerdesk.example.com
+  currency: PKR
+  timezone: Asia/Karachi
+  utcOffsetMinutes: 300
+  payroll:
+    amountMinor: 12000000
+    dayOfMonth: 5
+  transferCutoff:
+    hour: 15
+    minute: 0
+  quietHours:
+    startHour: 22
+    endHour: 7
+  workHours:
+    startHour: 7
+    endHour: 22
+  bankName: National Sandbox Bank
+  workerEmail: sunrise@worker.ledgerdesk.example.com
+startedAt: 2027-03-01T07:00:00+05:00
+endedAt: 2027-03-11T18:00:00+05:00

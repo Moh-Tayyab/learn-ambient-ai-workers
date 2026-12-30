@@ -1,0 +1,14 @@
+From: City Utilities Billing <billing+19@vendor19.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt 1019
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <receipt-19-20270303@vendor19.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+This is a routine payment receipt from City Utilities for a February expense. No action is required.
+
+Receipt number: R-1019
+Amount: PKR 4,400
+Received: 3 March 2027

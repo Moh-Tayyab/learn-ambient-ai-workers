@@ -1,0 +1,14 @@
+From: CleanPro Supplies Billing <billing+6@vendor6.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt 1006
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <receipt-6-20270303@vendor6.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+This is a routine payment receipt from CleanPro Supplies for a February expense. No action is required.
+
+Receipt number: R-1006
+Amount: PKR 3,100
+Received: 3 March 2027

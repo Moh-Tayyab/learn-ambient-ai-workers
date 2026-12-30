@@ -1,0 +1,15 @@
+---
+sourceId: doc_crescent_payment_run_20270305
+title: Approved payment run — Friday 5 March 2027
+kind: payment_run
+arrivedAt: 2027-03-01T16:00:00+05:00
+metadata:
+  runId: PR-CRESCENT-2027-03-05
+  runDate: 2027-03-05
+  status: approved
+---
+
+payment_run_id,run_date,status
+PR-CRESCENT-2027-03-05,2027-03-05,approved
+invoice_number,supplier_id,amount_minor,currency,due_date
+MF-2291,metroflour_karachi,5200000,PKR,2027-03-05

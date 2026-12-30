@@ -1,0 +1,43 @@
+- at: 2027-03-01T07:30:00+05:00
+  kind: schedule
+  sourceId: sched_morning_brief_20270301
+  description: Monday morning check
+- at: 2027-03-01T09:10:00+05:00
+  kind: message
+  sourceId: mail_20270301_0910_receipt
+  file: mail/20270301-0910-receipt.eml
+- at: 2027-03-01T09:15:00+05:00
+  kind: message
+  sourceId: mail_20270301_0915_receipt2
+  file: mail/20270301-0915-receipt2.eml
+- at: 2027-03-01T10:00:00+05:00
+  kind: message
+  sourceId: mail_20270301_1000_delivery_note
+  file: mail/20270301-1000-delivery-note.eml
+- at: 2027-03-01T10:00:00+05:00
+  kind: document_change
+  sourceId: doc_delivery_note_20270301
+  file: documents/delivery-note-20270301.md
+- at: 2027-03-02T07:30:00+05:00
+  kind: schedule
+  sourceId: sched_morning_brief_20270302
+  description: Tuesday morning check
+- at: 2027-03-02T08:00:00+05:00
+  kind: bank_row
+  sourceId: txn_20270302_0800_bank_fee
+- at: 2027-03-02T11:00:00+05:00
+  kind: message
+  sourceId: mail_20270302_1100_gulfpack_statement
+  file: mail/20270302-1100-gulfpack-statement.eml
+- at: 2027-03-02T12:00:00+05:00
+  kind: message
+  sourceId: mail_20270302_1200_tax_newsletter
+  file: mail/20270302-1200-tax-newsletter.eml
+- at: 2027-03-11T07:10:00+05:00
+  kind: message
+  sourceId: mail_20270311_0710_price_question
+  file: mail/20270311-0710-price-question.eml
+- at: 2027-03-11T07:30:00+05:00
+  kind: schedule
+  sourceId: sched_morning_brief_20270311
+  description: Thursday morning check (after the close)
