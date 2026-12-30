@@ -59,6 +59,30 @@ Run everything: `npm run check` (typecheck + 8 architecture rules + tests + 256 
 | Reference product baseline | `benchmarks/product/2026-12-30-reference-day-claude-duet.md` | `unavailable` — step-00 row 5 (learner-only) still TODO: no plan, region or test account recorded; every Duet comparison cell stays blank | 2026-12-30 |
 | CI workflow | `.github/workflows/regression-gate.yml` committed | written and equivalent to the local pipeline; its first GitHub Actions run happens on push | 2026-12-30 |
 
+### What the baseline tells me, and what it can't
+
+**Tells me:** on the frozen reference day the worker answers all 11 level-0 questions
+correctly and on time, with citations into its own tenant's sources, twice in a row with
+byte-identical answers, citations and cost — so the design call's `k=1` determinism rule
+now rests on a measured diff, not an assumption. Every money figure, date and time in
+those answers (84,000 · 210,000 · 126,000 · 12,300 · 3,600 · 5 March 2027 · 10:00) traces
+to a key computation or a source row; if one didn't, the gate would name it as an invented
+fact and fail. The whole run cost **$0.026862 for 22 accepted answers = $0.001221 per
+accepted task** — that is the bar the first live model row has to beat, and the model record
+of the same run is consistency-checked against the product record so the two can't drift.
+
+**Can't tell me:** nothing about alerts — level-0 scope has no notifications, so precision
+and recall are `unavailable (level-0 scope)`, never 100%, and the quiet-day floor stays
+unexercised until a full-day run exists; nothing about review minutes — `unavailable` until
+the step-8 inbox times them (no cap invented); nothing about the reference product —
+Claude Duet has no access record (step-00 row 5 is a learner-only row and still `TODO`),
+so every Duet cell and the matched verdict stay blank rather than filled from a vendor page;
+and nothing about live models — the model row is a scripted replay whose tokens and cost are
+adapter estimates, and k=2 identical runs prove determinism for a *deterministic* script,
+not reliability for a stochastic one (that is what the k=3 tiers in `floors.yaml` are for).
+This baseline is one-sided and level-0-deep on purpose: it is the floor later steps re-run
+after every change, not the finish line.
+
 ## Client role-play
 
 ## AI-free challenge
