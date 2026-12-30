@@ -64,7 +64,7 @@ below the 120,000 payroll rule. The only code-checked option is `defer:2027-03-0
 
 - **One thing he wanted changed:** Send a notification/alert when the 07:30 morning brief is ready so he doesn't miss it among other morning alerts.
 - **Additional feedback:** Agreed that no outgoing payment should happen without human approval; also noted that incoming QR code payments should be received automatically, while any outgoing send or reversal must ask for explicit human permission first.
-- **Whether changed:** The 07:30 morning-brief notification was **not changed in Step 01** because the frozen `reference-day@v1` and `quiet-days@v1` answer keys explicitly require `notification=false` for morning briefs (no quiet-morning alerts). It is recorded as a future opt-in notification preference. Incoming QR receipts vs outgoing/reversal approval already matches our worker's read-only observation + approval-bound action rule.
+- **Whether changed:** The 07:30 morning-brief notification was **not changed in Step 01** because `quiet-days@v1` forbids alerts on quiet mornings (`mustNotContain: [alert]` and expected notification count `0`) and `src/duties/brief.ts` sets `notification: false` on morning briefs (`reference-day@v1` has no `notification` field on `expectedBriefs`). It is recorded as a future opt-in notification preference. Incoming QR receipts vs outgoing/reversal approval already matches our worker's read-only observation + approval-bound action rule.
 
 ## Reflection
 
