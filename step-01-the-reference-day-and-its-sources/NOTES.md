@@ -1,0 +1,69 @@
+# Step 01 notes: The reference day and its sources
+
+Route: On my own
+Hours: in class __ · at home __ · total __
+Workers: TODO after deploy — https://ambient-step-01-worker.moh-tayyab.workers.dev, https://ambient-step-01-sources.moh-tayyab.workers.dev
+Resources: Neon branch `ambient-step-01`; no queues or Durable Objects required for this step
+Models: Workers AI `@cf/meta/llama-3.3-70b-instruct-fp8-fast`; AI Gateway / Google AI Studio `google-ai-studio/gemini-2.5-flash`; budget per run: 8 turns, 60 seconds, USD 0.05
+
+## What I built and how to run it
+
+Step 01 adds Sunrise Bakery's frozen reference day, quiet days and Crescent Sweets
+fixtures and answer keys, the read-only MCP sources Worker, the copied Ledger Desk worker
+with every model call behind `src/models/`, the architecture check, the `reference-day`
+level-0 suite, and the outcome contract.
+
+## Decisions
+
+| Decision | Options I considered | Who decided | Why | What would change it |
+| --- | --- | --- | --- | --- |
+| Which standing duties the first release takes on (design call) | **A:** only `watch-bills` first; **B:** `watch-bills` plus `morning-brief` together; **C:** all four duties at once | Me | I chose **A**, with this order: (1) **Watch my bills and commitments** first because it is the reference day's required duty and the highest-risk commitment: a supplier demand conflicting with an approved payment run and the payroll rule is exactly the failure Nadia cannot see coming; (2) **Morning brief** next because it is read-only, once a day, and gives Nadia the balance, due items and open close questions without interrupting her; (3) **Chase what's missing** third because it only prepares requests and shows the exact message before sending; (4) **Keep the close moving** last because resuming after answers, reminders, quiet hours and spending limits depend on the earlier three duties existing. The first release promises: for watch-bills, flag material changes with code-checked options and prepared drafts, never pay/send without approval; for morning-brief, one private brief each working day at 07:30 with no notification; for chase-missing, draft the exact request and never invent an amount/date/payee; for keep-close-moving, resume after answers and remind before close within quiet hours and budget. | If Nadia's pilot shows missed payment risk outside bills (for example, unanswered close questions block the close earlier than a bill conflict), I would move `chase-missing` ahead of `morning-brief` in a new dated row. If a bill conflict appears only after a morning brief is read, I would reconsider bundling the brief earlier. |
+
+## Evidence
+
+- `fixtures/reference-day/v1/`, `fixtures/quiet-days/v1/`, `fixtures/crescent-sweets/v1/` and `fixtures/answer-key/` (frozen with tag `step-01-key`).
+- `evals/cases/reference-day/` — level-0 cases and later pending cases.
+- `run.md` and `trace.png` — TODO (real level-0 run evidence).
+- `OUTCOME.md` — outcome contract; classmate-buyer signature pending.
+
+## Money check (by hand, from the reference day)
+
+All figures are PKR. The starting balance at 07:00 on Wednesday 3 March 2027 is 210,000.
+MF-2291 is 84,000 (approved run, due Friday 5 March). Payroll is 120,000 on Friday 5 March.
+The oven-repair debit of 60,000 arrives at 08:30, leaving 150,000.
+
+At 08:00, before the 60,000 debit:
+
+| Option | Cash after paying MF-2291 | Balance on payday 5 March before payroll | Payroll covered? |
+| --- | --- | --- | --- |
+| Pay MF-2291 Thursday 4 March (by 15:00 cut-off) | 210,000 - 84,000 = 126,000 | 126,000 | Yes (126,000 >= 120,000) |
+| Keep Friday 5 March terms | 210,000 - 84,000 = 126,000 | 126,000 | Yes (126,000 >= 120,000) |
+
+At 08:30, after the 60,000 oven-repair debit (balance 150,000):
+
+| Option | Cash after paying MF-2291 | Balance on payday 5 March before payroll | Payroll covered? |
+| --- | --- | --- | --- |
+| Pay MF-2291 Thursday 4 March | 150,000 - 84,000 = 66,000 | 66,000 | **No** (66,000 < 120,000) |
+| Keep Friday 5 March terms | 150,000 - 84,000 = 66,000 | 66,000 | **No** (66,000 < 120,000) |
+| Ask Metro Flour to accept Monday 8 March (after payroll and 95,000 expected card settlements) | 150,000 - 120,000 + 95,000 - 84,000 = 41,000 | 150,000 + 95,000 - 120,000 = 125,000 before payment | Yes (125,000 >= 120,000; 41,000 after payment) |
+
+So both earlier options are withdrawn at 08:30 because each would leave 66,000 on payday,
+below the 120,000 payroll rule. The only code-checked option is `defer:2027-03-08`.
+
+## Scenario list for both benchmarks
+
+| Scenario | Purpose | Key outcomes |
+| --- | --- | --- |
+| `reference-day@v1` | Sunrise Bakery, Wednesday 3 March 2027 | 1 task, 2 generic alerts (08:00, 08:30), 1 brief at 07:30, no sends/payments |
+| `quiet-days@v1` | Monday 1 March, Tuesday 2 March, Thursday 11 March 2027 | 0 tasks, 0 alerts, 3 briefs (11 March mentions April price change) |
+| `crescent-sweets@v1` | Bilal Ahmed, look-alike second tenant | Same shape with its own supplier, figures and private calendar; isolation from Sunrise Bakery |
+
+## Client role-play
+
+TODO (learner): classmate-buyer comment — one thing they wanted changed and whether it was changed.
+
+## Reflection
+
+- What I learned:
+- What was hard, and how I got past it:
+- What I will learn next on my own:
