@@ -2,7 +2,7 @@
 
 Route: On my own
 Hours: in class 0 · at home 8 · total 8
-Workers: TODO after deploy — https://ambient-step-01-worker.moh-tayyab.workers.dev, https://ambient-step-01-sources.moh-tayyab.workers.dev
+Workers: https://ambient-step-01-worker.moh-tayyab.workers.dev, https://ambient-step-01-sources.moh-tayyab.workers.dev
 Resources: Neon branch `ambient-step-01`; no queues or Durable Objects required for this step
 Models: Workers AI `@cf/meta/llama-3.3-70b-instruct-fp8-fast`; AI Gateway / Google AI Studio `google-ai-studio/gemini-2.5-flash`; budget per run: 8 turns, 60 seconds, USD 0.05
 

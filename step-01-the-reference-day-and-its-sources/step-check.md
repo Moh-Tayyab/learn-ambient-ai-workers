@@ -56,7 +56,7 @@ None found. That means these rules hold, not that the step is right: the review 
 | No frozen answer key was edited after `step-01-key` | yes |
 | The keys were frozen before the first run (`run.md`) was committed | yes |
 | Tag step-01-done | yes |
-| Everything is committed | yes |
+| Everything is committed | not checked: 4 changed or new file(s) not committed yet (review them in GitHub Desktop) |
 
 **Secrets**
 
@@ -105,7 +105,7 @@ None found. That means these rules hold, not that the step is right: the review 
 | --- | --- |
 | `step-01-the-reference-day-and-its-sources`: `npm run typecheck` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `npm test` passes | yes |
-| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  3.96s (transform 4.11s, setup 0ms, import 9.88s, tests 6.82s, environment 3ms) |
+| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  4.08s (transform 3.70s, setup 0ms, import 9.32s, tests 7.01s, environment 3ms) |
 | `step-01-the-reference-day-and-its-sources`: `npm run evals` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `evals` summary | yes: suite                          checks   failed   evidence / Total: 256 checks, 256 passed, 0 failed (measured=255, documented=0, unavailable=1) / All eval checks passed. |
 | `step-01-the-reference-day-and-its-sources/scripts/check-architecture.sh` passes | yes |
@@ -117,4 +117,4 @@ None found. That means these rules hold, not that the step is right: the review 
 | `step-01-the-reference-day-and-its-sources/step-check.md` is unedited | yes |
 
 
-Seal (lets `stepcheck` confirm this report is unedited): 6cfbdbf390ebe898
+Seal (lets `stepcheck` confirm this report is unedited): 1a04c8108f0d8517

@@ -23,7 +23,7 @@
     "build": "cf build",
     "deploy": "npm run deploy:worker && npm run deploy:sources",
     "deploy:worker": "cf deploy --force",
-    "deploy:sources": "cd sources && cf deploy --force"
+    "deploy:sources": "vite build sources --config sources/vite.config.ts && (cd sources && cf deploy --prebuilt --force)"
   },
   "dependencies": {
     "@earendil-works/pi-ai": "1.8.0",
