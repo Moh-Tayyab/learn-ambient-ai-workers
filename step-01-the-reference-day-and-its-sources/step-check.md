@@ -49,12 +49,14 @@ None found. That means these rules hold, not that the step is right: the review 
 | `.cloudflare/` is not committed | yes |
 | `dist/` (build output) is not committed | yes |
 | `traces/` (raw traces) is not committed | yes |
+| A lockfile is committed beside `step-01-the-reference-day-and-its-sources/package.json` | yes |
 | The design-call commit holds the decision, not code | yes |
 | The design-call commit changes NOTES.md | yes |
 | Code was committed after the design call | yes |
 | No frozen answer key was edited after `step-01-key` | yes |
-| Tag step-01-done | not checked: not tagged yet: tag the commit in GitHub Desktop once the step is finished |
-| Everything is committed | not checked: 56 changed or new file(s) not committed yet (review them in GitHub Desktop) |
+| The keys were frozen before the first run (`run.md`) was committed | yes |
+| Tag step-01-done | yes |
+| Everything is committed | yes |
 
 **Secrets**
 
@@ -103,7 +105,7 @@ None found. That means these rules hold, not that the step is right: the review 
 | --- | --- |
 | `step-01-the-reference-day-and-its-sources`: `npm run typecheck` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `npm test` passes | yes |
-| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  4.06s (transform 4.26s, setup 0ms, import 10.42s, tests 6.32s, environment 4ms) |
+| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  3.96s (transform 4.11s, setup 0ms, import 9.88s, tests 6.82s, environment 3ms) |
 | `step-01-the-reference-day-and-its-sources`: `npm run evals` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `evals` summary | yes: suite                          checks   failed   evidence / Total: 256 checks, 256 passed, 0 failed (measured=255, documented=0, unavailable=1) / All eval checks passed. |
 | `step-01-the-reference-day-and-its-sources/scripts/check-architecture.sh` passes | yes |
@@ -115,4 +117,4 @@ None found. That means these rules hold, not that the step is right: the review 
 | `step-01-the-reference-day-and-its-sources/step-check.md` is unedited | yes |
 
 
-Seal (lets `stepcheck` confirm this report is unedited): 30b46448e41b72a7
+Seal (lets `stepcheck` confirm this report is unedited): 6cfbdbf390ebe898
