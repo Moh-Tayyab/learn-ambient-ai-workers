@@ -24,7 +24,7 @@ level-0 suite, and the outcome contract.
 - `fixtures/reference-day/v1/`, `fixtures/quiet-days/v1/`, `fixtures/crescent-sweets/v1/` and `fixtures/answer-key/` (frozen with tag `step-01-key`).
 - `evals/cases/reference-day/` — level-0 cases and later pending cases.
 - `run.md` and `trace.png` — measured level-0 eval/replay summary and real Cloudflare AI Gateway `ledger-desk` live log screenshot (`google/gemini-2.5-flash`).
-- `OUTCOME.md` — outcome contract; classmate-buyer signature pending.
+- `OUTCOME.md` — outcome contract, signed by Muhammad Tayyab and Ahmed (classmate-buyer) on 2026-12-30.
 
 ## Money check (by hand, from the reference day)
 
@@ -60,7 +60,11 @@ below the 120,000 payroll rule. The only code-checked option is `defer:2027-03-0
 
 ## Client role-play
 
-TODO (learner): classmate-buyer comment — one thing they wanted changed and whether it was changed.
+**Classmate-buyer:** Ahmed (playing Nadia / bakery owner), reviewed 2026-12-30.
+
+- **One thing he wanted changed:** Send a notification/alert when the 07:30 morning brief is ready so he doesn't miss it among other morning alerts.
+- **Additional feedback:** Agreed that no outgoing payment should happen without human approval; also noted that incoming QR code payments should be received automatically, while any outgoing send or reversal must ask for explicit human permission first.
+- **Whether changed:** The 07:30 morning-brief notification was **not changed in Step 01** because the frozen `reference-day@v1` and `quiet-days@v1` answer keys explicitly require `notification=false` for morning briefs (no quiet-morning alerts). It is recorded as a future opt-in notification preference. Incoming QR receipts vs outgoing/reversal approval already matches our worker's read-only observation + approval-bound action rule.
 
 ## Reflection
 

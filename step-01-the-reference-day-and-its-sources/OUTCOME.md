@@ -283,3 +283,8 @@ No live DLQ alert delivery, real-connector end-to-end event against external sys
 pilot was run; live Neon migrations through `0005`, Worker deploy, queue consumer attachment,
 `/healthz`, live RLS verification through `app_user`, and live Workers AI / AI Gateway
 (Google AI Studio) qualification were verified.
+
+## Signatures
+
+- **Builder (Learner):** Muhammad Tayyab — `2026-12-30`
+- **Classmate-buyer (playing Nadia):** Ahmed — `2026-12-30` — *"Want a notification/alert for the 07:30 morning brief so it isn't missed among other alerts; keep human approval required for every outgoing payment; incoming QR payments can be received automatically, while outgoing sends and reversals must ask permission first."* (07:30 brief alert not changed in Step 01 due to frozen `notification=false` answer key; recorded as a future opt-in preference. Approval rule for outgoing/reversals already matches the contract.)
