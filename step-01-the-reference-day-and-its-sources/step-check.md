@@ -2,7 +2,7 @@
 
 Made by the work-checker skill (scripts/check.py). No AI: the same files always give the same report. Saved unedited; to change it, run the check again.
 
-**Read:** `step-01-the-reference-day-and-its-sources/README.md` (its Submission checklist); the files in `step-01-the-reference-day-and-its-sources`; git (tracked files, the design-call commit, tags, changes); `npm run typecheck`, `npm test`, `npm run evals` (recorded answers) and the architecture check
+**Read:** `step-01-the-reference-day-and-its-sources/README.md` (its Submission checklist); the files in `step-01-the-reference-day-and-its-sources`; git (tracked files, the design-call commit, tags, changes); `npm run typecheck`, `npm test`, `npm run evals` (recorded answers) and the architecture check; the deployed Workers, opened without signing in
 
 ## Exceptions to look into (0)
 
@@ -56,7 +56,7 @@ None found. That means these rules hold, not that the step is right: the review 
 | No frozen answer key was edited after `step-01-key` | yes |
 | The keys were frozen before the first run (`run.md`) was committed | yes |
 | Tag step-01-done | yes |
-| Everything is committed | not checked: 4 changed or new file(s) not committed yet (review them in GitHub Desktop) |
+| Everything is committed | yes |
 
 **Secrets**
 
@@ -105,10 +105,18 @@ None found. That means these rules hold, not that the step is right: the review 
 | --- | --- |
 | `step-01-the-reference-day-and-its-sources`: `npm run typecheck` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `npm test` passes | yes |
-| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  4.08s (transform 3.70s, setup 0ms, import 9.32s, tests 7.01s, environment 3ms) |
+| `step-01-the-reference-day-and-its-sources`: `test` summary | yes: Test Files  10 passed (10) / Tests  67 passed (67) / Duration  3.83s (transform 4.24s, setup 0ms, import 9.95s, tests 6.40s, environment 3ms) |
 | `step-01-the-reference-day-and-its-sources`: `npm run evals` passes | yes |
 | `step-01-the-reference-day-and-its-sources`: `evals` summary | yes: suite                          checks   failed   evidence / Total: 256 checks, 256 passed, 0 failed (measured=255, documented=0, unavailable=1) / All eval checks passed. |
 | `step-01-the-reference-day-and-its-sources/scripts/check-architecture.sh` passes | yes |
+
+**The live Workers (--live)**
+
+| Check | Result |
+| --- | --- |
+| `https://ambient-step-01-worker.moh-tayyab.workers.dev` answers | yes |
+| `https://ambient-step-01-sources.moh-tayyab.workers.dev` answers | yes |
+| Anything behind sign-in | not checked: the checker never signs in and never calls a model, so the worker's duty runs, the inbox and each bakery's data are yours to test, signed in as Sunrise Bakery and as Crescent Sweets (your run.md and trace.png) |
 
 **Saved checker reports**
 
@@ -117,4 +125,4 @@ None found. That means these rules hold, not that the step is right: the review 
 | `step-01-the-reference-day-and-its-sources/step-check.md` is unedited | yes |
 
 
-Seal (lets `stepcheck` confirm this report is unedited): 1a04c8108f0d8517
+Seal (lets `stepcheck` confirm this report is unedited): 62c5cec6a268917f
