@@ -1,0 +1,46 @@
+# Step 02 — the regression gate.
+#
+# The four floors from SUBMITTING.md section 9 and the design call's pass rules live in
+# step-02-two-benchmark-records/evals/floors.yaml. This workflow runs the frozen eval
+# suites and then the gate (`scripts/score.ts`), which re-scores the committed benchmark
+# records against the frozen answer keys. Nothing else decides pass or fail: break a
+# floor in floors.yaml or a rule in a record and this goes red.
+name: regression-gate
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: step-02-two-benchmark-records
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: step-02-two-benchmark-records/package-lock.json
+
+      - name: Install
+        run: npm ci
+
+      - name: Typecheck and architecture rails
+        run: |
+          npm run typecheck
+          npm run check:architecture
+
+      - name: Tests — record schemas and the scorer on hand-made records
+        run: npm test
+
+      - name: Frozen eval suites
+        run: |
+          npm run evals
+          npm run evals:level0
+
+      - name: The gate — floors and pass rules
+        run: npm run score

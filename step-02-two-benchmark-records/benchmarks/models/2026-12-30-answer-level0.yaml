@@ -1,0 +1,27 @@
+duty: answer-level0
+scenario: reference-day@v1
+provider: scripted
+model_id: recorded-answers
+version: reference-day@v1
+date: 2026-12-30
+route: single
+runs: 2
+tokens:
+  input: 83612
+  output: 1040
+  cached_input: 0
+retries: 0
+latency_ms:
+  median: 20
+  p95: 147
+reviewer_minutes: null
+accepted: 22
+critical_defects: 0
+variable_cost_usd: 0.026862
+cost_per_accepted_task_usd: 0.001221
+label: measured
+raw_output: benchmarks/raw/2026-12-30-reference-day.json
+notes: "Deterministic scripted replay of the frozen recorded answers through the
+  level-0 ask path (MCP sources, fixed clock) — not a live model call: tokens
+  and cost are adapter estimates. Live model rows arrive when a live adapter
+  runs this duty."
