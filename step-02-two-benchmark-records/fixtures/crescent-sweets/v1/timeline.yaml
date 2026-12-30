@@ -1,0 +1,10 @@
+- at: 2027-03-03T07:30:00+05:00
+  kind: schedule
+  sourceId: sched_morning_brief_crescent_20270303
+- at: 2027-03-03T08:00:00+05:00
+  kind: message
+  sourceId: mail_crescent_20270303_0800_metro_demand
+  file: mail/20270303-0800-metro-demand.eml
+- at: 2027-03-03T08:30:00+05:00
+  kind: bank_row
+  sourceId: txn_crescent_20270303_0830_repair

@@ -1,0 +1,10 @@
+From: CleanPro Supplies <billing@cleanpro.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt R-4202
+Date: Mon, 01 Mar 2027 09:15:00 +0500
+Message-ID: <receipt-r-4202-20270301@cleanpro.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+Routine receipt for cleaning supplies. Amount PKR 2,100. No action required.

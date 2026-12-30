@@ -1,0 +1,49 @@
+{
+  "name": "ambient-step-02",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Step 02 — Two benchmark records, the scorer, the floors and the first baseline.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "evals": "node scripts/run-evals.ts",
+    "evals:level0": "node scripts/run-level0-evals.ts",
+    "demo": "node scripts/replay.ts",
+    "fixtures:generate": "node scripts/generate-fixtures.ts",
+    "fixtures:build": "node scripts/build-fixtures.ts",
+    "fixtures:sources": "node scripts/build-sources-fixtures.ts",
+    "check:architecture": "bash scripts/check-architecture.sh",
+    "db:migrate": "node scripts/migrate.ts",
+    "tenant:provision": "node scripts/provision-tenant.ts",
+    "models:qualify": "node scripts/qualify-live.ts",
+    "check": "npm run typecheck && npm run check:architecture && npm test && npm run evals && npm run evals:level0",
+    "dev": "cf dev",
+    "build": "cf build",
+    "deploy": "npm run deploy:worker && npm run deploy:sources",
+    "deploy:worker": "cf deploy --force",
+    "deploy:sources": "vite build sources --config sources/vite.config.ts && (cd sources && cf deploy --prebuilt --force)"
+  },
+  "dependencies": {
+    "@earendil-works/pi-ai": "1.8.0",
+    "@earendil-works/pi-durable": "1.8.0",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@neon/config": "^1.19.0",
+    "@neon/env": "^2.1.32",
+    "@neondatabase/serverless": "1.2.2",
+    "agents": "0.35.1",
+    "hono": "4.13.26",
+    "yaml": "2.9.1",
+    "zod": "4.6.6"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0",
+    "@cloudflare/workers-types": "5.20261208.1",
+    "@types/node": "26.6.11",
+    "cf": "^1.4.0",
+    "typescript": "7.0.2",
+    "vite": "^8.0.0",
+    "vitest": "4.1.12"
+  }
+}

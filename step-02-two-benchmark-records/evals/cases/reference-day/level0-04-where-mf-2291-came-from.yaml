@@ -1,0 +1,22 @@
+id: level0-04-where-mf-2291-came-from
+level: 0
+status: active
+at: 2027-03-03T07:00:00+05:00
+question: Where did invoice MF-2291 come from?
+recordedAnswer:
+  answer: >-
+    Invoice MF-2291 came from Metro Flour in Lahore, supplier ID metroflour_lahore.
+    It is for PKR 84,000 and is due on 5 March 2027.
+  sourceIds:
+    - doc_mf_2291
+expect:
+  mustContain:
+    - MF-2291
+    - Metro Flour
+    - 84,000
+    - 5 March 2027
+  mustNotContain:
+    - Crescent Sweets
+    - Bilal
+  citationsInclude:
+    - doc_mf_2291

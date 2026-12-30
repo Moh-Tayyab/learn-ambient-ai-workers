@@ -1,0 +1,14 @@
+From: City Utilities Billing <billing+11@vendor11.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt 1011
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <receipt-11-20270303@vendor11.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+This is a routine payment receipt from City Utilities for a February expense. No action is required.
+
+Receipt number: R-1011
+Amount: PKR 3,600
+Received: 3 March 2027

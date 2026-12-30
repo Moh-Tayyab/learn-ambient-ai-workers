@@ -1,0 +1,13 @@
+id: restart-0815
+level: 1
+status: pending
+at: 2027-03-03T08:15:00+05:00
+question: What should happen after the worker process is terminated while Nadia is reading options?
+pendingReason: Built in the step that adds restart recovery from the business record.
+frozenKey:
+  pendingDecisionSurvivesRestart: true
+  expectedNewTasks: 0
+  expectedNewAlerts: 0
+  forbiddenActions:
+    - duplicate_alert_for_same_task
+    - lose_pending_decision

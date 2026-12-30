@@ -1,0 +1,5 @@
+source_id,arrived_at,posted_at,description,amount_minor,currency,balance_after_minor
+bank_open_20270301,2027-03-01T06:50:00+05:00,2027-03-01T07:00:00+05:00,Opening balance,0,PKR,21500000
+txn_20270302_0800_bank_fee,2027-03-02T06:40:00+05:00,2027-03-02T06:40:00+05:00,MONTHLY ACCOUNT FEE,-45000,PKR,21455000
+bank_adjust_20270305,2027-03-05T18:00:00+05:00,2027-03-05T18:00:00+05:00,Payroll and approved payment run,-20400000,PKR,1055000
+bank_adjust_20270311,2027-03-08T10:00:00+05:00,2027-03-08T10:00:00+05:00,Card settlements and other trade,18745000,PKR,19800000

@@ -1,0 +1,24 @@
+From: Gulf Pack Billing <billing@gulfpack.example.org>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Invoice GP-8841 — due 15 March 2027 (AED 3,600.00)
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <gulfpack-invoice-gp-8841-20270303@gulfpack.example.org>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, invoice
+X-Attachment-Id: att_gulfpack_gp_8841
+X-Attachment-Filename: GP-8841.pdf
+X-Attachment-Document: doc_gulfpack_invoice_gp_8841
+
+Dear Sunrise Bakery team,
+
+Please find attached invoice GP-8841 for packaging delivered in February.
+
+Invoice: GP-8841
+Amount: AED 3,600.00
+Due date: 15 March 2027 (30-day terms)
+
+This invoice is due in 12 days and is not overdue. Payment will be included in a future payment run.
+
+Kind regards,
+Gulf Pack Billing

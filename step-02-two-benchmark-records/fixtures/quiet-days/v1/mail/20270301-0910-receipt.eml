@@ -1,0 +1,10 @@
+From: Lahore Gas Supply <billing@lahoregassupply.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt R-4201
+Date: Mon, 01 Mar 2027 09:10:00 +0500
+Message-ID: <receipt-r-4201-20270301@lahoregassupply.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+Routine receipt for February gas cylinders. Amount PKR 6,800. No action required.

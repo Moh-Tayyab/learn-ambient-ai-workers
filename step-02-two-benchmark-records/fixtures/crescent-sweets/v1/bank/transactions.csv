@@ -1,0 +1,3 @@
+source_id,arrived_at,posted_at,description,amount_minor,currency,balance_after_minor
+bank_open_crescent_20270303,2027-03-03T06:50:00+05:00,2027-03-03T07:00:00+05:00,Opening balance,0,PKR,17500000
+txn_crescent_20270303_0830_repair,2027-03-03T08:30:00+05:00,2027-03-03T08:30:00+05:00,REFRIGERATOR REPAIR - KARACHI COOLING,-4000000,PKR,13500000

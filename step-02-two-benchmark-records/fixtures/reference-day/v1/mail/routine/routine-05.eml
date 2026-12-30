@@ -1,0 +1,14 @@
+From: Packaging House Billing <billing+5@vendor5.example.com>
+To: sunrise@worker.ledgerdesk.example.com
+Subject: Payment receipt 1005
+Date: Wed, 03 Mar 2027 08:01:00 +0500
+Message-ID: <receipt-5-20270303@vendor5.example.com>
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+X-LedgerDesk-Tags: routine, receipt
+
+This is a routine payment receipt from Packaging House for a February expense. No action is required.
+
+Receipt number: R-1005
+Amount: PKR 3,000
+Received: 3 March 2027
